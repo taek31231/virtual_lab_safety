@@ -326,7 +326,7 @@ function printout() {
     <table>${summary().map(r => `<tr><th>${r[0]}</th><td>${r[1]}</td><td>${r[2]}</td></tr>`).join('')}</table>
     <h2>나의 다짐</h2><ul>${PLEDGE.map(p => `<li>☑ ${esc(p)}</li>`).join('')}</ul>
     <p class="sign">서명: ____________________</p>
-    <p class="src">용산고 지구과학실 · 가상 실험 도구 익히기 / 내용: 서울특별시교육청 「2023 과학실 안전관리 및 안전매뉴얼」</p>`;
+    <p class="src">용산고 지구과학실 · 가상 실험실 튜토리얼 / 내용: 서울특별시교육청 「2023 과학실 안전관리 및 안전매뉴얼」</p>`;
 }
 
 go(st.step || 0);
