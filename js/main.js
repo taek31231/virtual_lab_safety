@@ -50,7 +50,7 @@ function go(i) {
   [intro, find, dress, cards, drills, pledge][i]();
 }
 const nextBtn = (i, label = '다음 단계로 →') => `<button class="btn primary" data-go="${i}">${label}</button>`;
-$('stage').addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) go(+b.dataset.go); });
+document.addEventListener('click', e => { const b = e.target.closest('[data-go]'); if (b) go(+b.dataset.go); });
 
 /* ---------- 0. 시작 ---------- */
 function intro() {
