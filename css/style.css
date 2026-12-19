@@ -144,6 +144,33 @@ body[data-step="1"] .room svg { cursor:crosshair; }
 .toast button { pointer-events:auto; cursor:pointer; position:absolute; right:8px; top:6px; background:rgba(255,255,255,.2); border:0; color:#fff; border-radius:6px; width:24px; height:24px; padding:0; }
 @keyframes pop { from { transform:translateY(-8px); opacity:0; } }
 
+/* ---------- 휴대폰 화면 (js/phone.js 가 <html class="phone"> 을 붙임) ---------- */
+html.phone body { height:auto; min-height:100%; }
+html.phone .topbar { gap:8px; padding:0 8px; }
+html.phone .topbar h1 { display:none; }
+html.phone .steps { gap:4px; } html.phone .steps button { padding:2px; } html.phone .steps b { width:28px; height:28px; }
+html.phone .dock { display:flex; flex-direction:column; gap:10px; padding:10px; font-size:15px; }
+html.phone .dock > * { position:relative; inset:auto; transform:none; width:auto; max-width:none; box-shadow:0 2px 10px rgba(0,0,0,.12); }
+html.phone .dock .info:not(.show) { display:none; }
+html.phone .findPanel .top { flex-wrap:wrap; }
+html.phone .findPanel .top p:not(.count) { flex-basis:100%; order:3; }
+html.phone .checklist li { padding:.35em .75em; }
+html.phone .sheet { position:fixed; inset:var(--tb) 0 0 0; border-radius:0; z-index:8; font-size:15px; padding:.8em .9em 4em; }
+html.phone .head { gap:.5em; }
+@media (orientation: portrait) {
+  html.phone .dress, html.phone .drill, html.phone .pledge { grid-template-columns:1fr; gap:1em; }
+  html.phone .tiles { grid-template-columns:1fr; }
+  html.phone .fig { position:sticky; top:-.8em; z-index:2; padding:.3em; box-shadow:0 4px 10px rgba(0,0,0,.12); }
+  html.phone .fig svg { max-height:30vh; }
+}
+@media (orientation: landscape) {
+  html.phone .dress { grid-template-columns:minmax(0, 28%) 1fr; }
+  html.phone .fig { position:sticky; top:0; }
+  html.phone .fig svg { max-height:calc(100vh - var(--tb) - 2em); }
+}
+html.phone .name input { width:100%; margin:.4em 0 0; }
+html.phone .toasts { position:fixed; top:auto; bottom:12px; left:50%; transform:translateX(-50%); width:94%; z-index:20; font-size:14px; }
+
 /* ---------- 인쇄 ---------- */
 .printout { display:none; }
 @media print {

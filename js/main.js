@@ -3,6 +3,9 @@ import { FACILITIES, GEAR, DRESS, CARDS, DRILLS, PLEDGE } from './content.js';
 import { roomSVG, pinXY } from './room.js';
 import { figureSVG } from './figure.js';
 import { toast } from './toast.js';
+import { phoneDock } from './phone.js';
+
+phoneDock(['#info', '#findPanel']);   // 휴대폰: 설명·찾기 패널을 그림 아래로
 
 const $ = id => document.getElementById(id);
 const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
