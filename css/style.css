@@ -187,3 +187,4 @@ html.phone .toasts { position:fixed; top:auto; bottom:12px; left:50%; transform:
   .printout .src { margin-top:12mm; color:#555; font-size:9pt; }
 }
 body:not([data-step="1"]) .toasts { top:auto; bottom:5%; flex-direction:column-reverse; }
+@media (orientation: landscape) { html.phone .toasts, html.phone body.ovl .toasts { width:min(94%, 480px); left:auto; right:10px; transform:none; } }
